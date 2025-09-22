@@ -1,5 +1,7 @@
 # 🎬 React Native Film-App | Expo, TypeScript & Tailwind CSS
 
+![App-Screenshot](https://github.com/ramazanozguven/17_React-Native-Film-App-Expo-TypeScript-Tailwind-CSS/blob/43a2b693ca7acb2e04061ce64a76eda85cc2cfc1/Screenschot%20des%20Projekt.png)
+
 ## 🤖 Einführung
 
 Diese App wurde mit **Expo**, **TypeScript** und **Tailwind CSS** entwickelt. Sie ruft Filmdaten ab und erstellt mit Hilfe von **Appwrite** einen Beliebtheitsalgorithmus. Nutzer können Filme nahtlos durchsuchen, die nach verschiedenen Interaktionsmetriken sortiert werden. Die App setzt moderne UI/UX-Prinzipien ein, um eine reaktionsschnelle, ansprechende Oberfläche und skalierbare Performance sicherzustellen.
